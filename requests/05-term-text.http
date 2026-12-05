@@ -1,0 +1,9 @@
+GET dish/_search?filter_path=hits.total.value,hits.hits._source
+{
+  "size": 6,
+  "track_total_hits": true,
+  "_source": ["name", "category", "price"],
+  "query": {
+    "term": { "name": "宫保鸡丁" }
+  }
+}

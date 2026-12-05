@@ -1,0 +1,6 @@
+*.pdf
+__pycache__/
+*.pyc
+/提交记录.txt
+.runtime/
+~$*

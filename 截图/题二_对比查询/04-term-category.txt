@@ -1,0 +1,39 @@
+Kibana Dev Tools / Console
+http://127.0.0.1:15601/app/dev_tools#/console/shell
+
+请求：
+GET dish/_search?filter_path=hits.total.value,hits.hits._source
+{
+  "size": 6,
+  "track_total_hits": true,
+  "_source": ["name", "category", "price"],
+  "query": {
+    "term": { "category": "川菜" }
+  }
+}
+
+HTTP 200
+完整响应：
+{
+  "hits": {
+    "total": {
+      "value": 2
+    },
+    "hits": [
+      {
+        "_source": {
+          "name": "宫保鸡丁",
+          "category": "川菜",
+          "price": 28
+        }
+      },
+      {
+        "_source": {
+          "name": "辣子鸡",
+          "category": "川菜",
+          "price": 32
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+POST dish/_analyze?filter_path=tokens.token
+{
+  "field": "name",
+  "text": "宫保鸡丁"
+}

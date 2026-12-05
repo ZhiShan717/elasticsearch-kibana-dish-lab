@@ -1,0 +1,84 @@
+{
+  "status": "passed",
+  "network_requests": 0,
+  "api_result_sha256": "b4eb1bb3d718ebd2e3b468f757b5e4a10d46f43227ed9bb46468601805851ac1",
+  "captures": {
+    "01-create-index": {
+      "png": "截图\\题一_必交\\01-create-index.png",
+      "width": 1680,
+      "height": 1120,
+      "png_sha256": "8f2b6f4eec242b55bba6dec6eb6f433e34ffe604257e943f749d8c360c86b7db",
+      "transcript": "截图\\题一_必交\\01-create-index.txt",
+      "transcript_sha256": "b0d348a93fa677976d4add45b06558c003306d12783aee7bfdca0acc3d4fac10",
+      "request_sha256": "122d4b0c46039b91f97d0608c665edac7cca205c68001d0566e4c1b856a374fa",
+      "ui_record_sha256": "742cec59dc1b1153699dfdd0a931952fe2471a80dac37b9171fc0625408ed298",
+      "http_status": 200
+    },
+    "02-bulk-dishes": {
+      "png": "截图\\题一_必交\\02-bulk-dishes.png",
+      "width": 1680,
+      "height": 1120,
+      "png_sha256": "f0cf2bbfb9ba94de6021af8eda478986d1c088839debfb0d4047cafbf371bf76",
+      "transcript": "截图\\题一_必交\\02-bulk-dishes.txt",
+      "transcript_sha256": "621c2ece04dec27d920695b0d9837c1c20ec18e6a954da1fdfd7d489d7036a02",
+      "request_sha256": "2ddec593c9d1e38bb1734d5e8beefb3401d9c1fc08c930a01facfd475c7526d8",
+      "ui_record_sha256": "c4a47d264339572af1a3cdbd06345f9a67af19cafea4fd75492eb533ba26946d",
+      "http_status": 200
+    },
+    "03-match-chicken": {
+      "png": "截图\\题一_必交\\03-match-chicken.png",
+      "width": 1680,
+      "height": 1120,
+      "png_sha256": "e384a6b1ab173d571164a8e0f4401886a73353304b843a1908566efb0dd98d32",
+      "transcript": "截图\\题一_必交\\03-match-chicken.txt",
+      "transcript_sha256": "d53e482d8cf8e3b193eb80d349ad6ca054b0a3f561b86b81594efe4094d39e66",
+      "request_sha256": "fe199392fb32cc10c7e2769607356848c901ed4dedd586827ca8f14afa1485f6",
+      "ui_record_sha256": "76ecba66a9c696fb708aa2d79796e57937a1ecfae9dd4cdca1e99c7adc6890e3",
+      "http_status": 200
+    },
+    "04-term-category": {
+      "png": "截图\\题二_对比查询\\04-term-category.png",
+      "width": 1680,
+      "height": 1120,
+      "png_sha256": "35db2e672a8b54a47708f9f6c940abe23fec98f74814594ae7b0e669e46c9397",
+      "transcript": "截图\\题二_对比查询\\04-term-category.txt",
+      "transcript_sha256": "dcb79e385504df1f87a4271ac3d0e60146caccff6638e9924ef170ff3e725ffd",
+      "request_sha256": "587e10fef517f2276dde0e3e7658f65bafa33c414aaa99a9663bf8d550c29be7",
+      "ui_record_sha256": "8d62a6ce33d2cd058a068bf78086a02cbf0a00f21da120e48c7e8401445ac993",
+      "http_status": 200
+    },
+    "05-term-text": {
+      "png": "截图\\题二_对比查询\\05-term-text.png",
+      "width": 1680,
+      "height": 1120,
+      "png_sha256": "423898bcc2bd740620e78fd56d5cbcd5e8b7a1e2ff882c6abd5cffd9fb76fb3e",
+      "transcript": "截图\\题二_对比查询\\05-term-text.txt",
+      "transcript_sha256": "7b4268a03f74aa0b22c0ab7460293ed2923b3a7808f5129fe68e7a594b05e837",
+      "request_sha256": "2e2e24572ecd1b4afff3da3a755fc5bd9e08033c975cfd92b5f7b68898a4c3e0",
+      "ui_record_sha256": "14138a83a02c10973dd2d2e539bd95a3fbea20c03a23fb1f61ada4ed7ca530b7",
+      "http_status": 200
+    },
+    "06-match-name-and": {
+      "png": "截图\\题二_对比查询\\06-match-name-and.png",
+      "width": 1680,
+      "height": 1120,
+      "png_sha256": "3a541b34e614632825623c79687e46b309ae74e3e09567c32aa6bc6e3ecd19c3",
+      "transcript": "截图\\题二_对比查询\\06-match-name-and.txt",
+      "transcript_sha256": "c80a3f515e88c5da7eeaf0d2d3c0a48655bf7942bbe411d97f0669e68d7a510c",
+      "request_sha256": "9e0d25fbd87acaeda51c203f9501a45505760523299c69f461dbc232e5a9a797",
+      "ui_record_sha256": "51645c6bacf01e57c70337ff971924638f396d5cf78899094fc939a7b934625b",
+      "http_status": 200
+    },
+    "07-analyze": {
+      "png": "截图\\题二_对比查询\\07-analyze.png",
+      "width": 1680,
+      "height": 1120,
+      "png_sha256": "d639b0b0f6aaac367a4ae7171ce05593563fd949a89f26567be8518938756f0a",
+      "transcript": "截图\\题二_对比查询\\07-analyze.txt",
+      "transcript_sha256": "4c74af6c7f352e1e0921b5fe13303f5a917124cf5e8fd0f8db9e9ca0c64cd90c",
+      "request_sha256": "2878f00e2905586302469364e3f4ded8bdb6c80ec6769b01e5ccee0ad24ebccb",
+      "ui_record_sha256": "ee7df49763a0e8ab596179827df7b5ce3fb7bed1c1eb8ec8f7acccb1e366862e",
+      "http_status": 200
+    }
+  }
+}

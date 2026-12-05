@@ -1,0 +1,223 @@
+{
+  "base_url": "http://127.0.0.1:19200",
+  "index": "dish",
+  "prepared": false,
+  "server": {
+    "http_status": 200,
+    "response": {
+      "version": {
+        "number": "8.17.0"
+      }
+    }
+  },
+  "mapping": {
+    "http_status": 200,
+    "response": {
+      "dish": {
+        "mappings": {
+          "properties": {
+            "category": {
+              "type": "keyword"
+            },
+            "name": {
+              "type": "text"
+            },
+            "price": {
+              "type": "double"
+            }
+          }
+        }
+      }
+    }
+  },
+  "all_documents": {
+    "http_status": 200,
+    "response": {
+      "took": 3,
+      "timed_out": false,
+      "_shards": {
+        "total": 1,
+        "successful": 1,
+        "skipped": 0,
+        "failed": 0
+      },
+      "hits": {
+        "total": {
+          "value": 6,
+          "relation": "eq"
+        },
+        "max_score": 1.0,
+        "hits": [
+          {
+            "_index": "dish",
+            "_id": "1",
+            "_score": 1.0,
+            "_source": {
+              "name": "宫保鸡丁",
+              "category": "川菜",
+              "price": 28
+            }
+          },
+          {
+            "_index": "dish",
+            "_id": "2",
+            "_score": 1.0,
+            "_source": {
+              "name": "辣子鸡",
+              "category": "川菜",
+              "price": 32
+            }
+          },
+          {
+            "_index": "dish",
+            "_id": "3",
+            "_score": 1.0,
+            "_source": {
+              "name": "番茄炒蛋",
+              "category": "家常菜",
+              "price": 16
+            }
+          },
+          {
+            "_index": "dish",
+            "_id": "4",
+            "_score": 1.0,
+            "_source": {
+              "name": "红烧牛肉",
+              "category": "家常菜",
+              "price": 36
+            }
+          },
+          {
+            "_index": "dish",
+            "_id": "5",
+            "_score": 1.0,
+            "_source": {
+              "name": "鸡蛋炒饭",
+              "category": "主食",
+              "price": 12
+            }
+          },
+          {
+            "_index": "dish",
+            "_id": "6",
+            "_score": 1.0,
+            "_source": {
+              "name": "牛肉炒面",
+              "category": "主食",
+              "price": 18
+            }
+          }
+        ]
+      }
+    }
+  },
+  "03-match-chicken": {
+    "http_status": 200,
+    "response": {
+      "hits": {
+        "total": {
+          "value": 3
+        },
+        "hits": [
+          {
+            "_source": {
+              "name": "辣子鸡",
+              "category": "川菜",
+              "price": 32
+            }
+          },
+          {
+            "_source": {
+              "name": "宫保鸡丁",
+              "category": "川菜",
+              "price": 28
+            }
+          },
+          {
+            "_source": {
+              "name": "鸡蛋炒饭",
+              "category": "主食",
+              "price": 12
+            }
+          }
+        ]
+      }
+    }
+  },
+  "04-term-category": {
+    "http_status": 200,
+    "response": {
+      "hits": {
+        "total": {
+          "value": 2
+        },
+        "hits": [
+          {
+            "_source": {
+              "name": "宫保鸡丁",
+              "category": "川菜",
+              "price": 28
+            }
+          },
+          {
+            "_source": {
+              "name": "辣子鸡",
+              "category": "川菜",
+              "price": 32
+            }
+          }
+        ]
+      }
+    }
+  },
+  "05-term-text": {
+    "http_status": 200,
+    "response": {
+      "hits": {
+        "total": {
+          "value": 0
+        }
+      }
+    }
+  },
+  "06-match-name-and": {
+    "http_status": 200,
+    "response": {
+      "hits": {
+        "total": {
+          "value": 1
+        },
+        "hits": [
+          {
+            "_source": {
+              "name": "宫保鸡丁",
+              "category": "川菜",
+              "price": 28
+            }
+          }
+        ]
+      }
+    }
+  },
+  "07-analyze": {
+    "http_status": 200,
+    "response": {
+      "tokens": [
+        {
+          "token": "宫"
+        },
+        {
+          "token": "保"
+        },
+        {
+          "token": "鸡"
+        },
+        {
+          "token": "丁"
+        }
+      ]
+    }
+  },
+  "status": "passed"
+}

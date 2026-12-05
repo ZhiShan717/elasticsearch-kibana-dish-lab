@@ -1,0 +1,31 @@
+{
+  "elasticsearch": {
+    "version": "8.17.0",
+    "clusterName": "dish-lab-20261205"
+  },
+  "kibana": {
+    "version": "8.17.0",
+    "overall": {
+      "level": "available",
+      "summary": "All services and plugins are available"
+    }
+  },
+  "containers": [
+    {
+      "name": "/es-kibana-lab-20261205-es",
+      "id": "a979151bac35bb48aaa756b972245fb682e5ddb5e42e840c78eeaad0f7d0232b",
+      "image": "docker.elastic.co/elasticsearch/elasticsearch:8.17.0",
+      "imageID": "sha256:4ef347461b967ca7932d8c44098a6766d3725cb0396e5b0ab47c32ddb2fe5476",
+      "state": "running",
+      "health": "healthy"
+    },
+    {
+      "name": "/es-kibana-lab-20261205-kibana",
+      "id": "0dded39312d6b241e3cd0898af747eadf659c1fcb712a7496b3fce0c72ff8180",
+      "image": "docker.elastic.co/kibana/kibana:8.17.0",
+      "imageID": "sha256:353fdb787fb45cba8d51d810d96396f25d96190a308ae15ef99e97a5c8a63567",
+      "state": "running",
+      "health": "healthy"
+    }
+  ]
+}

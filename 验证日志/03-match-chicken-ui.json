@@ -1,0 +1,35 @@
+{
+  "url": "http://127.0.0.1:15601/api/console/proxy?path=dish%2F_search%3Ffilter_path%3Dhits.total.value%2Chits.hits._source&method=GET",
+  "status": 200,
+  "request": "{  \"size\": 6,  \"track_total_hits\": true,  \"_source\": [\"name\", \"category\", \"price\"],  \"query\": {    \"match\": { \"name\": \"鸡\" }  }}\n",
+  "response": {
+    "hits": {
+      "total": {
+        "value": 3
+      },
+      "hits": [
+        {
+          "_source": {
+            "name": "辣子鸡",
+            "category": "川菜",
+            "price": 32
+          }
+        },
+        {
+          "_source": {
+            "name": "宫保鸡丁",
+            "category": "川菜",
+            "price": 28
+          }
+        },
+        {
+          "_source": {
+            "name": "鸡蛋炒饭",
+            "category": "主食",
+            "price": 12
+          }
+        }
+      ]
+    }
+  }
+}

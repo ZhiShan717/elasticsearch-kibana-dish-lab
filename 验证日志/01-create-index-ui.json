@@ -1,0 +1,10 @@
+{
+  "url": "http://127.0.0.1:15601/api/console/proxy?path=dish%3Ffilter_path%3Dacknowledged%2Cshards_acknowledged%2Cindex&method=PUT",
+  "status": 200,
+  "request": "{  \"settings\": {    \"number_of_shards\": 1,    \"number_of_replicas\": 0  },  \"mappings\": {    \"properties\": {      \"name\": { \"type\": \"text\" },      \"category\": { \"type\": \"keyword\" },      \"price\": { \"type\": \"double\" }    }  }}\n",
+  "response": {
+    "acknowledged": true,
+    "shards_acknowledged": true,
+    "index": "dish"
+  }
+}

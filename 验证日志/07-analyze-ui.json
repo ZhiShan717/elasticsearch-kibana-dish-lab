@@ -1,0 +1,21 @@
+{
+  "url": "http://127.0.0.1:15601/api/console/proxy?path=dish%2F_analyze%3Ffilter_path%3Dtokens.token&method=POST",
+  "status": 200,
+  "request": "{  \"field\": \"name\",  \"text\": \"宫保鸡丁\"}\n",
+  "response": {
+    "tokens": [
+      {
+        "token": "宫"
+      },
+      {
+        "token": "保"
+      },
+      {
+        "token": "鸡"
+      },
+      {
+        "token": "丁"
+      }
+    ]
+  }
+}

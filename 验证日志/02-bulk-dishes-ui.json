@@ -1,0 +1,40 @@
+{
+  "url": "http://127.0.0.1:15601/api/console/proxy?path=dish%2F_bulk%3Frefresh%3Dwait_for%26filter_path%3Derrors%2Citems.*.status%2Citems.*.error&method=POST",
+  "status": 200,
+  "request": "{\"index\":{\"_id\":\"1\"}}\n{\"name\":\"宫保鸡丁\",\"category\":\"川菜\",\"price\":28}\n{\"index\":{\"_id\":\"2\"}}\n{\"name\":\"辣子鸡\",\"category\":\"川菜\",\"price\":32}\n{\"index\":{\"_id\":\"3\"}}\n{\"name\":\"番茄炒蛋\",\"category\":\"家常菜\",\"price\":16}\n{\"index\":{\"_id\":\"4\"}}\n{\"name\":\"红烧牛肉\",\"category\":\"家常菜\",\"price\":36}\n{\"index\":{\"_id\":\"5\"}}\n{\"name\":\"鸡蛋炒饭\",\"category\":\"主食\",\"price\":12}\n{\"index\":{\"_id\":\"6\"}}\n{\"name\":\"牛肉炒面\",\"category\":\"主食\",\"price\":18}\n",
+  "response": {
+    "errors": false,
+    "items": [
+      {
+        "index": {
+          "status": 201
+        }
+      },
+      {
+        "index": {
+          "status": 201
+        }
+      },
+      {
+        "index": {
+          "status": 201
+        }
+      },
+      {
+        "index": {
+          "status": 201
+        }
+      },
+      {
+        "index": {
+          "status": 201
+        }
+      },
+      {
+        "index": {
+          "status": 201
+        }
+      }
+    ]
+  }
+}

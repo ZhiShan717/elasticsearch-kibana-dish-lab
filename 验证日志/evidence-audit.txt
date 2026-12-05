@@ -1,0 +1,10 @@
+CHECKED 01-create-index: source/body/status/response/TXT/PNG
+CHECKED 02-bulk-dishes: source/body/status/response/TXT/PNG
+CHECKED 03-match-chicken: source/body/status/response/TXT/PNG
+CHECKED 04-term-category: source/body/status/response/TXT/PNG
+CHECKED 05-term-text: source/body/status/response/TXT/PNG
+CHECKED 06-match-name-and: source/body/status/response/TXT/PNG
+CHECKED 07-analyze: source/body/status/response/TXT/PNG
+Saved offline audit: 验证日志\evidence-audit.json
+PNG checks cover file structure and distinct bytes; review actual capture origin separately.
+ALL EVIDENCE CHECKS PASSED

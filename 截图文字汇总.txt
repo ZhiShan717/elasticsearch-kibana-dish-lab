@@ -1,0 +1,288 @@
+题目原文
+
+1.在 Kibana Dev Tools 里：建一个 dish 索引并定义 Mapping（name 用 text、category 用 keyword、price 用 double）；用 _bulk 批量导入至少 5 道菜；再做一次 match 搜索（搜某个菜名关键词）。把这些请求和结果截图，整理成文档提交 Git。
+
+2.对比体验“分词 vs 不分词”：对同一份数据，分别用 match（对 name 这个 text 字段）和 term（对 category 这个 keyword 字段）各查一次，记录结果差异，并用 100 字说明为什么 text 字段用 term 常常查不到。整理成文档提交 Git。
+
+提交栏文字
+
+Kibana 中建索引、_bulk 导入与 match 搜索的请求和结果截图（支持上传多张） *
+点击选择多张，或拖拽/粘贴多张截图
+
+match 与 term 对比查询结果截图（选交）
+点击选择多张，或拖拽/粘贴多张截图
+
+截图1  截图\题一_必交\01-create-index.png
+
+Kibana Dev Tools / Console
+http://127.0.0.1:15601/app/dev_tools#/console/shell
+
+请求：
+PUT dish?filter_path=acknowledged,shards_acknowledged,index
+{
+  "settings": {
+    "number_of_shards": 1,
+    "number_of_replicas": 0
+  },
+  "mappings": {
+    "properties": {
+      "name": { "type": "text" },
+      "category": { "type": "keyword" },
+      "price": { "type": "double" }
+    }
+  }
+}
+
+HTTP 200
+完整响应：
+{
+  "acknowledged": true,
+  "shards_acknowledged": true,
+  "index": "dish"
+}
+
+截图2  截图\题一_必交\02-bulk-dishes.png
+
+Kibana Dev Tools / Console
+http://127.0.0.1:15601/app/dev_tools#/console/shell
+
+请求：
+POST dish/_bulk?refresh=wait_for&filter_path=errors,items.*.status,items.*.error
+{"index":{"_id":"1"}}
+{"name":"宫保鸡丁","category":"川菜","price":28}
+{"index":{"_id":"2"}}
+{"name":"辣子鸡","category":"川菜","price":32}
+{"index":{"_id":"3"}}
+{"name":"番茄炒蛋","category":"家常菜","price":16}
+{"index":{"_id":"4"}}
+{"name":"红烧牛肉","category":"家常菜","price":36}
+{"index":{"_id":"5"}}
+{"name":"鸡蛋炒饭","category":"主食","price":12}
+{"index":{"_id":"6"}}
+{"name":"牛肉炒面","category":"主食","price":18}
+
+HTTP 200
+完整响应：
+{
+  "errors": false,
+  "items": [
+    {
+      "index": {
+        "status": 201
+      }
+    },
+    {
+      "index": {
+        "status": 201
+      }
+    },
+    {
+      "index": {
+        "status": 201
+      }
+    },
+    {
+      "index": {
+        "status": 201
+      }
+    },
+    {
+      "index": {
+        "status": 201
+      }
+    },
+    {
+      "index": {
+        "status": 201
+      }
+    }
+  ]
+}
+
+截图3  截图\题一_必交\03-match-chicken.png
+
+Kibana Dev Tools / Console
+http://127.0.0.1:15601/app/dev_tools#/console/shell
+
+请求：
+GET dish/_search?filter_path=hits.total.value,hits.hits._source
+{
+  "size": 6,
+  "track_total_hits": true,
+  "_source": ["name", "category", "price"],
+  "query": {
+    "match": { "name": "鸡" }
+  }
+}
+
+HTTP 200
+完整响应：
+{
+  "hits": {
+    "total": {
+      "value": 3
+    },
+    "hits": [
+      {
+        "_source": {
+          "name": "辣子鸡",
+          "category": "川菜",
+          "price": 32
+        }
+      },
+      {
+        "_source": {
+          "name": "宫保鸡丁",
+          "category": "川菜",
+          "price": 28
+        }
+      },
+      {
+        "_source": {
+          "name": "鸡蛋炒饭",
+          "category": "主食",
+          "price": 12
+        }
+      }
+    ]
+  }
+}
+
+截图4  截图\题二_对比查询\04-term-category.png
+
+Kibana Dev Tools / Console
+http://127.0.0.1:15601/app/dev_tools#/console/shell
+
+请求：
+GET dish/_search?filter_path=hits.total.value,hits.hits._source
+{
+  "size": 6,
+  "track_total_hits": true,
+  "_source": ["name", "category", "price"],
+  "query": {
+    "term": { "category": "川菜" }
+  }
+}
+
+HTTP 200
+完整响应：
+{
+  "hits": {
+    "total": {
+      "value": 2
+    },
+    "hits": [
+      {
+        "_source": {
+          "name": "宫保鸡丁",
+          "category": "川菜",
+          "price": 28
+        }
+      },
+      {
+        "_source": {
+          "name": "辣子鸡",
+          "category": "川菜",
+          "price": 32
+        }
+      }
+    ]
+  }
+}
+
+截图5  截图\题二_对比查询\05-term-text.png
+
+Kibana Dev Tools / Console
+http://127.0.0.1:15601/app/dev_tools#/console/shell
+
+请求：
+GET dish/_search?filter_path=hits.total.value,hits.hits._source
+{
+  "size": 6,
+  "track_total_hits": true,
+  "_source": ["name", "category", "price"],
+  "query": {
+    "term": { "name": "宫保鸡丁" }
+  }
+}
+
+HTTP 200
+完整响应：
+{
+  "hits": {
+    "total": {
+      "value": 0
+    }
+  }
+}
+
+截图6  截图\题二_对比查询\06-match-name-and.png
+
+Kibana Dev Tools / Console
+http://127.0.0.1:15601/app/dev_tools#/console/shell
+
+请求：
+GET dish/_search?filter_path=hits.total.value,hits.hits._source
+{
+  "size": 6,
+  "track_total_hits": true,
+  "_source": ["name", "category", "price"],
+  "query": {
+    "match": {
+      "name": {
+        "query": "宫保鸡丁",
+        "operator": "and"
+      }
+    }
+  }
+}
+
+HTTP 200
+完整响应：
+{
+  "hits": {
+    "total": {
+      "value": 1
+    },
+    "hits": [
+      {
+        "_source": {
+          "name": "宫保鸡丁",
+          "category": "川菜",
+          "price": 28
+        }
+      }
+    ]
+  }
+}
+
+截图7  截图\题二_对比查询\07-analyze.png
+
+Kibana Dev Tools / Console
+http://127.0.0.1:15601/app/dev_tools#/console/shell
+
+请求：
+POST dish/_analyze?filter_path=tokens.token
+{
+  "field": "name",
+  "text": "宫保鸡丁"
+}
+
+HTTP 200
+完整响应：
+{
+  "tokens": [
+    {
+      "token": "宫"
+    },
+    {
+      "token": "保"
+    },
+    {
+      "token": "鸡"
+    },
+    {
+      "token": "丁"
+    }
+  ]
+}

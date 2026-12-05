@@ -1,0 +1,14 @@
+PUT dish?filter_path=acknowledged,shards_acknowledged,index
+{
+  "settings": {
+    "number_of_shards": 1,
+    "number_of_replicas": 0
+  },
+  "mappings": {
+    "properties": {
+      "name": { "type": "text" },
+      "category": { "type": "keyword" },
+      "price": { "type": "double" }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+SOURCE PASS: 7 Console requests and 6-dish NDJSON are consistent
+MAPPING/DATA PASS: text, keyword, double; exact six submitted dishes
+QUERY PASS 03-match-chicken.http: hits=3; 辣子鸡, 宫保鸡丁, 鸡蛋炒饭
+QUERY PASS 04-term-category.http: hits=2; 宫保鸡丁, 辣子鸡
+QUERY PASS 05-term-text.http: hits=0; (none)
+QUERY PASS 06-match-name-and.http: hits=1; 宫保鸡丁
+ANALYZE PASS: 宫 | 保 | 鸡 | 丁
+Saved actual API evidence: 验证日志\api-result.json
+ONLINE PASS: all assertions used real Elasticsearch responses

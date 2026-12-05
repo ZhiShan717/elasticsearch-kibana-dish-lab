@@ -1,0 +1,52 @@
+[
+  {
+    "image": "docker.elastic.co/elasticsearch/elasticsearch:8.17.0",
+    "loaded": true,
+    "dockerImageID": "sha256:4ef347461b967ca7932d8c44098a6766d3725cb0396e5b0ab47c32ddb2fe5476",
+    "repoDigests": [
+      "docker.elastic.co/elasticsearch/elasticsearch@sha256:4ef347461b967ca7932d8c44098a6766d3725cb0396e5b0ab47c32ddb2fe5476"
+    ],
+    "officialIndexDigest": "sha256:2f602552550869fb29b6fd5848c5118d3ef3a2e1d5d45802e3ab9088cb2de8e2",
+    "officialAMD64ManifestDigest": "sha256:dcd9f4564dc6f9f34d2ca12c09df65a575f8b5151155809a62caf71c4ecba8ea",
+    "officialConfigDigest": "sha256:431e45eb81b5970945980676f646ae8c93bd5996f783b1272d21a257bca0cdc7",
+    "allRootfsDiffIDsMatch": true,
+    "configurationFieldsMatch": true,
+    "verifiedConfigurationFields": [
+      "Env",
+      "Cmd",
+      "Entrypoint",
+      "User",
+      "WorkingDir",
+      "ExposedPorts",
+      "Volumes",
+      "Labels",
+      "StopSignal"
+    ],
+    "layerCount": 10
+  },
+  {
+    "image": "docker.elastic.co/kibana/kibana:8.17.0",
+    "loaded": true,
+    "dockerImageID": "sha256:353fdb787fb45cba8d51d810d96396f25d96190a308ae15ef99e97a5c8a63567",
+    "repoDigests": [
+      "docker.elastic.co/kibana/kibana@sha256:353fdb787fb45cba8d51d810d96396f25d96190a308ae15ef99e97a5c8a63567"
+    ],
+    "officialIndexDigest": "sha256:c773dc5a40b1739d7db6e559844ed45db08f15a25e0b66e00c176e3a1f6ace7e",
+    "officialAMD64ManifestDigest": "sha256:15884572fc31df5c6b5fd1bdae2b5a0b331738ac094a9b36cd529151d9c8f167",
+    "officialConfigDigest": "sha256:2864ddd9e1062ec37dac4bdeff2bf6948550a47fa1b933ef10bd3622b9c0e6f9",
+    "allRootfsDiffIDsMatch": true,
+    "configurationFieldsMatch": true,
+    "verifiedConfigurationFields": [
+      "Env",
+      "Cmd",
+      "Entrypoint",
+      "User",
+      "WorkingDir",
+      "ExposedPorts",
+      "Volumes",
+      "Labels",
+      "StopSignal"
+    ],
+    "layerCount": 13
+  }
+]

@@ -1,0 +1,28 @@
+Kibana Dev Tools / Console
+http://127.0.0.1:15601/app/dev_tools#/console/shell
+
+请求：
+POST dish/_analyze?filter_path=tokens.token
+{
+  "field": "name",
+  "text": "宫保鸡丁"
+}
+
+HTTP 200
+完整响应：
+{
+  "tokens": [
+    {
+      "token": "宫"
+    },
+    {
+      "token": "保"
+    },
+    {
+      "token": "鸡"
+    },
+    {
+      "token": "丁"
+    }
+  ]
+}

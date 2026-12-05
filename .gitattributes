@@ -1,0 +1,7 @@
+* text=auto
+*.py text eol=lf
+*.sh text eol=lf
+*.http text eol=lf
+*.ndjson text eol=lf
+*.png binary
+*.docx binary

@@ -1,0 +1,26 @@
+Kibana Dev Tools / Console
+http://127.0.0.1:15601/app/dev_tools#/console/shell
+
+请求：
+PUT dish?filter_path=acknowledged,shards_acknowledged,index
+{
+  "settings": {
+    "number_of_shards": 1,
+    "number_of_replicas": 0
+  },
+  "mappings": {
+    "properties": {
+      "name": { "type": "text" },
+      "category": { "type": "keyword" },
+      "price": { "type": "double" }
+    }
+  }
+}
+
+HTTP 200
+完整响应：
+{
+  "acknowledged": true,
+  "shards_acknowledged": true,
+  "index": "dish"
+}

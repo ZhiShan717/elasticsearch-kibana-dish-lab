@@ -1,0 +1,13 @@
+POST dish/_bulk?refresh=wait_for&filter_path=errors,items.*.status,items.*.error
+{"index":{"_id":"1"}}
+{"name":"宫保鸡丁","category":"川菜","price":28}
+{"index":{"_id":"2"}}
+{"name":"辣子鸡","category":"川菜","price":32}
+{"index":{"_id":"3"}}
+{"name":"番茄炒蛋","category":"家常菜","price":16}
+{"index":{"_id":"4"}}
+{"name":"红烧牛肉","category":"家常菜","price":36}
+{"index":{"_id":"5"}}
+{"name":"鸡蛋炒饭","category":"主食","price":12}
+{"index":{"_id":"6"}}
+{"name":"牛肉炒面","category":"主食","price":18}

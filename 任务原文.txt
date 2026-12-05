@@ -1,0 +1,13 @@
+题目原文
+
+1.在 Kibana Dev Tools 里：建一个 dish 索引并定义 Mapping（name 用 text、category 用 keyword、price 用 double）；用 _bulk 批量导入至少 5 道菜；再做一次 match 搜索（搜某个菜名关键词）。把这些请求和结果截图，整理成文档提交 Git。
+
+2.对比体验“分词 vs 不分词”：对同一份数据，分别用 match（对 name 这个 text 字段）和 term（对 category 这个 keyword 字段）各查一次，记录结果差异，并用 100 字说明为什么 text 字段用 term 常常查不到。整理成文档提交 Git。
+
+提交栏文字
+
+Kibana 中建索引、_bulk 导入与 match 搜索的请求和结果截图（支持上传多张） *
+点击选择多张，或拖拽/粘贴多张截图
+
+match 与 term 对比查询结果截图（选交）
+点击选择多张，或拖拽/粘贴多张截图
